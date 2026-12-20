@@ -1,0 +1,8 @@
+{
+  "name": "Tracking Study — Web Học Tập Lớp 11",
+  "description": "Ứng dụng quản lý kế hoạch học tập, thư viện tài liệu, cộng đồng lớp học, tiến độ và Pomodoro dành cho học sinh lớp 11.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
